@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "athlete": "Demo Runner",
+    "goalRace": "City Marathon",
+    "raceDate": "2026-11-01",
+    "dataNote": "Synthetic demo data — no external APIs."
+  },
+  "trainingPlan": [
+    { "week": 1, "focus": "Base", "mileage": 28, "longRun": "8 mi easy" },
+    { "week": 2, "focus": "Base", "mileage": 32, "longRun": "10 mi easy" },
+    { "week": 3, "focus": "Build", "mileage": 36, "longRun": "12 mi w/ 4 mi @ MP" },
+    { "week": 4, "focus": "Recovery", "mileage": 24, "longRun": "6 mi easy" }
+  ],
+  "runs": [
+    {
+      "id": "run-1",
+      "date": "2026-05-20",
+      "type": "Easy",
+      "distanceMi": 5.2,
+      "durationMin": 46,
+      "avgPaceMinPerMi": 8.85,
+      "rpe": 4,
+      "notes": "Felt smooth; legs fresh."
+    },
+    {
+      "id": "run-2",
+      "date": "2026-05-22",
+      "type": "Tempo",
+      "distanceMi": 7.0,
+      "durationMin": 52,
+      "avgPaceMinPerMi": 7.43,
+      "rpe": 7,
+      "notes": "Harder second half; slight GI discomfort."
+    },
+    {
+      "id": "run-3",
+      "date": "2026-05-25",
+      "type": "Long",
+      "distanceMi": 12.0,
+      "durationMin": 98,
+      "avgPaceMinPerMi": 8.17,
+      "rpe": 6,
+      "notes": "Negative split last 3 miles; fueling helped."
+    }
+  ],
+  "meals": [
+    {
+      "id": "meal-1",
+      "date": "2026-05-21",
+      "meal": "Dinner",
+      "items": ["Grilled salmon", "Rice", "Roasted vegetables"],
+      "tags": ["high-protein", "moderate-carb"],
+      "calories": 720
+    },
+    {
+      "id": "meal-2",
+      "date": "2026-05-22",
+      "meal": "Pre-run breakfast",
+      "items": ["Oatmeal", "Banana", "Honey"],
+      "tags": ["high-carb", "low-fiber"],
+      "calories": 480
+    },
+    {
+      "id": "meal-3",
+      "date": "2026-05-24",
+      "meal": "Pre-long-run dinner",
+      "items": ["Pasta", "Marinara", "Side salad"],
+      "tags": ["high-carb"],
+      "calories": 810
+    }
+  ],
+  "insights": [
+    {
+      "runId": "run-2",
+      "linkedMealIds": ["meal-2"],
+      "summary": "High-carb pre-run meal; tempo felt strong early but RPE spiked — consider earlier dinner timing.",
+      "impact": "moderate"
+    },
+    {
+      "runId": "run-3",
+      "linkedMealIds": ["meal-3"],
+      "summary": "Carb-focused dinner correlated with steadier long-run pacing in final miles.",
+      "impact": "positive"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marathon Pace &amp; Fuel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Marathon Pace &amp; Fuel</h1>
+      <p class="subtitle">Plan training, log runs and meals, and review fueling impact — demo with stub data only.</p>
+      <div class="demo-banner" role="status">Synthetic data · No external APIs</div>
+    </header>
+
+    <nav class="tabs" aria-label="Sections">
+      <button type="button" data-panel="overview" aria-selected="true">Overview</button>
+      <button type="button" data-panel="plan" aria-selected="false">Training plan</button>
+      <button type="button" data-panel="runs" aria-selected="false">Runs</button>
+      <button type="button" data-panel="meals" aria-selected="false">Meals</button>
+      <button type="button" data-panel="insights" aria-selected="false">Fueling insights</button>
+    </nav>
+
+    <main>
+      <section id="overview" class="panel active" aria-label="Overview"></section>
+      <section id="plan" class="panel" aria-label="Training plan"></section>
+      <section id="runs" class="panel" aria-label="Runs"></section>
+      <section id="meals" class="panel" aria-label="Meals"></section>
+      <section id="insights" class="panel" aria-label="Insights"></section>
+    </main>
+
+    <footer>MIT License · Public demo · marathon-pace-fuel</footer>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
